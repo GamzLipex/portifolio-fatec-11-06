@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Currículo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+    <body>
+
+      <header>
+
+      <h1>Meu Portfólio</h1>
+
+        <nav>
+          <a href="index.html">Início</a>
+          <a href="sobre.html">Sobre Mim</a>
+          <a href="projetos.html">Projetos</a>
+          <a href="hobbies.html">Meus Hobbies</a>
+          <a href="curriculo.html">Currículo</a>
+        </nav>
+
+      </header>
+
+          <main>
+
+          <section class="curriculo">
+
+          <h2 class="curriculo-title">Currículo</h2>
+
+            <div class="curriculo-content">
+
+              <p><strong>Nome:</strong> Filipe Klempe de Farias</p>
+              <p><strong>Idade:</strong> 18 anos</p>
+              <p><strong>Email:</strong> filipeklempe2021@gmail.com</p>
+              <p><strong>Telefone:</strong> (14) 98808-0063</p>
+
+            <h3>Formação</h3>
+              <p>
+              Graduação em Desenvolvimento de Software Multiplataforma<br>
+              Fatec Rafael Almeida (2026 - Presente)
+              </p>
+
+            <h3>Experiência</h3>
+              <p>
+              Projetos com HTML, CSS e banco de dados.<br>
+              Desenvolvimento de páginas web responsivas e organização de conteúdo.
+              </p>
+
+            <h3>Habilidades</h3>
+              <p>
+              - HTML
+              <br>
+              - CSS
+              <br>
+              - JavaScript básico
+              <br>
+              - Trabalho em equipe
+              <br>
+              - Organização e responsabilidade
+              </p>
+
+            <h3>Objetivo</h3>
+              <p>
+              Buscar oportunidades de estágio ou trabalho como desenvolvedor web, aprimorando conhecimentos e contribuindo para projetos reais.
+              </p>
+
+            </div>
+
+          <button class="btn-download" onclick="baixarCurriculo()"> Baixar Currículo</button>
+
+          </section>
+
+        </main>
+
+      <script>
+      function baixarCurriculo() {
+        const link = document.createElement('a');
+        link.href = 'arquivos/curriculo.pdf';
+        link.download = 'curriculo.pdf';
+        link.click();
+      }
+      </script>
+
+    </body>
+</html>

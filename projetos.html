@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Meus Projetos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+  <body>
+
+    <header>
+
+    <h1>Meu Portfólio</h1>
+
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre Mim</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="hobbies.html">Meus Hobbies</a>
+        <a href="curriculo.html">Currículo</a>
+      </nav>
+
+    </header>
+
+      <main>
+
+      <section class="accordion">
+      <button class="accordion-header">
+      <span>Projetos Sérios</span>
+      <span class="accordion-icon">&#9656;</span>
+      </button>
+      <div class="accordion-content">
+      <div class="projeto-list">
+      <article class="projeto-item">
+      <img src="img/tcc.jpg" alt="Healthmind TCC" />
+      <div>
+      <h3>Healthmind TCC - Etec</h3>
+      <p>Aplicativo desenvolvido como TCC na Etec focado em saúde mental. Permite agendar consultas com psicólogos e oferece ferramentas para manter-se saudável e equilibrado emocionalmente.</p>
+      </div>
+      </article>
+
+      <article class="projeto-item">
+      <img src="img/alexandria.jpeg" alt="Alexandria" />
+      <div>
+      <h3>Alexandria - PI - Fatec</h3>
+      <p>Projeto integrador desenvolvido na Fatec. Plataforma de livraria virtual inovadora que permite aos usuários publicarem e compartilharem seus próprios livros, criando uma comunidade colaborativa de leitores e escritores.</p>
+      </div>
+      </article>
+      </div>
+      </div>
+      </section>
+
+      <section class="accordion">
+      <button class="accordion-header">
+      <span>Projetos dos Estudos</span>
+      <span class="accordion-icon">&#9656;</span>
+      </button>
+      <div class="accordion-content">
+      <div class="projeto-list">
+      <article class="projeto-item">
+      <img src="img/portifolio.png" alt="Portfólio" />
+      <div>
+      <h3>Portfólio - Atividade</h3>
+      <p>Atividade de desenvolvimento web criando um portfólio pessoal utilizando HTML e CSS, aplicando conceitos de Box Model, Reset CSS, estilização de elementos e organização de páginas web.</p>
+      </div>
+      </article>
+      </div>
+      </div>
+      </section>
+
+      <section class="accordion">
+      <button class="accordion-header">
+      <span>Projetos Não Sérios</span>
+      <span class="accordion-icon">&#9656;</span>
+      </button>
+      <div class="accordion-content">
+      <p style="text-align: center; padding: 20px; color: #666;">Nenhum projeto ainda nesta seção.</p>
+      </div>
+      </section>
+
+      </main>
+
+  <script>
+  document.querySelectorAll('.accordion-header').forEach(header => {
+    header.addEventListener('click', () => {
+      const section = header.parentElement;
+      const content = header.nextElementSibling;
+      section.classList.toggle('active');
+
+      if (section.classList.contains('active')) {
+        content.style.maxHeight = content.scrollHeight + 'px';
+      } else {
+        content.style.maxHeight = '0';
+      }
+    });
+  });
+  </script>
+
+  </body>
+</html>
